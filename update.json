@@ -1,0 +1,42 @@
+{
+    "versionName":  "2.0.11",
+    "versionCode":  2011,
+    "minSdk":  24,
+    "releaseNotes":  "Ã©Â¹Â¿Ã©ÂÂ³Ã§ÂÂ 2.0.11Ã¯Â¼ÂÃ¤Â¼ÂÃ¥ÂÂÃ©ÂÂ³Ã¤Â¹ÂÃ¦ÂÂ­Ã¦ÂÂ¾Ã£ÂÂÃ¦ÂµÂ·Ã¦ÂÂ¥Ã§ÂÂ¹Ã¦ÂÂÃ£ÂÂÃ¦Â­ÂÃ¨Â¯ÂÃ¦ÂÂÃ¦ÂÂÃ¤Â¸ÂÃ¦ÂÂ­Ã¦ÂÂ¾Ã§Â¨Â³Ã¥Â®ÂÃ¦ÂÂ§Ã£ÂÂ",
+    "force":  false,
+    "publishedAt":  "2026-12-14T00:00:00Z",
+    "packages":  [
+                     {
+                         "sha256":  "f03709a5070fcd1cb6d8cd95ae4b6666b0f9ab99f2867acb6ea5f387ebf71848",
+                         "versionName":  "2.0.11",
+                         "minSdk":  24,
+                         "abi":  "arm64-v8a",
+                         "versionCode":  2011003,
+                         "url":  "https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.11/LuYin.Music.Box-v2.0.11-arm64-v8a.apk"
+                     },
+                     {
+                         "sha256":  "dd15cde1c3f8f2a3ccd02cfc8b66b2062adac071d6ade57271aaa7994641254e",
+                         "versionName":  "2.0.11",
+                         "minSdk":  24,
+                         "abi":  "armeabi-v7a",
+                         "versionCode":  2011001,
+                         "url":  "https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.11/LuYin.Music.Box-v2.0.11-armeabi-v7a.apk"
+                     },
+                     {
+                         "sha256":  "8ee2ef591da367d44ddc4929578cc892c7328761093fdc5b55040fe8761f54a2",
+                         "versionName":  "2.0.11",
+                         "minSdk":  24,
+                         "abi":  "x86",
+                         "versionCode":  2011002,
+                         "url":  "https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.11/LuYin.Music.Box-v2.0.11-x86.apk"
+                     },
+                     {
+                         "sha256":  "d8396098b38bdbd5ac4324d4b375b007c17925e92846021e343b629ace8620ec",
+                         "versionName":  "2.0.11",
+                         "minSdk":  24,
+                         "abi":  "x86_64",
+                         "versionCode":  2011004,
+                         "url":  "https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.11/LuYin.Music.Box-v2.0.11-x86_64.apk"
+                     }
+                 ]
+}
