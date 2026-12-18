@@ -2,15 +2,15 @@
     "versionName":  "2.0.28",
     "versionCode":  258,
     "minSdk":  24,
-    "releaseNotes":  "【下载管理】\n• 有声书下载任务支持删除整本书：在下载管理中长按书名或点击删除按钮，可一次移除整本书及其任务与本地文件。\n• 下载任务列表展开更顺畅，下载失败或尚未开始的任务也能正常展开查看每一集。\n\n【文字与歌词渐变】\n• 全局文字颜色支持纯色、双色渐变、三色渐变和跟随主题，并支持整句渐变、单字渐变两种范围。\n• 渐变方向提供左至右、右至左、上至下、下至上、左上至右下、右上至左下、中心向外、对角折射八种选择。\n• 歌词可单独设置渐变模式、整句/单字范围与渐变方向，高亮歌词与逐字演唱效果更丰富。\n• 文字渐变色会按当前背景自动调整可读性，明暗主题下都保持清晰。\n\n【主题与界面】\n• 主题背景渐变新增梦幻、霓虹、极光、日落风格，与关闭、柔和、鲜明共七种样式。\n• 顶部标题、导航菜单等位置的文字显示更完整，渐变文字在各类布局下保持整齐。",
+    "releaseNotes":  "【下载管理】\n• 有声书下载任务支持删除整本书：在下载管理中长按书名或点击删除按钮，可一次移除整本书及其任务与本地文件。\n• 下载管理整本删除按钮使用清晰直观的垃圾桶图标，操作含义一目了然。\n• 下载任务列表展开更顺畅，下载失败或尚未开始的任务也能正常展开查看每一集。\n\n【文字与歌词渐变】\n• 全局文字颜色支持纯色、双色渐变、三色渐变和跟随主题，并支持整句渐变、单字渐变两种范围。\n• 渐变方向提供左至右、右至左、上至下、下至上、左上至右下、右上至左下、中心向外、对角折射八种选择。\n• 歌词可单独设置渐变模式、整句/单字范围与渐变方向，高亮歌词与逐字演唱效果更丰富。\n• 文字渐变色会按当前背景自动调整可读性，明暗主题下都保持清晰。\n\n【主题与界面】\n• 主题背景渐变新增梦幻、霓虹、极光、日落风格，与关闭、柔和、鲜明共七种样式。\n• 顶部标题、导航菜单等位置的文字显示更完整，渐变文字在各类布局下保持整齐。",
     "force":  false,
-    "publishedAt":  "2026-12-18T14:36:51Z",
+    "publishedAt":  "2026-12-18T17:41:18Z",
     "packages":  [
                      {
                          "abi":  "arm64-v8a",
                          "minSdk":  24,
                          "url":  "https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.28/LuYin.Music.Box-v2.0.28-arm64-v8a.apk",
-                         "sha256":  "f01f4532882441213646185e832cb0dc74253485bf8d020413372bd8449da2af",
+                         "sha256":  "ed5b8c275f2929f94e30996c22c0071273bde175f28badeb2558032b79aad4ec",
                          "versionCode":  258003,
                          "versionName":  "2.0.28"
                      },
@@ -18,7 +18,7 @@
                          "abi":  "armeabi-v7a",
                          "minSdk":  24,
                          "url":  "https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.28/LuYin.Music.Box-v2.0.28-armeabi-v7a.apk",
-                         "sha256":  "ae1513d5530b6e45d11719c2e78265a599180dfd0819fc20fb7eed76e09859fe",
+                         "sha256":  "7db7cafc5bd12d6cb646569e227b07bafaeeb68b2efab9c67eb8b1ec84412305",
                          "versionCode":  258001,
                          "versionName":  "2.0.28"
                      },
@@ -26,7 +26,7 @@
                          "abi":  "x86",
                          "minSdk":  24,
                          "url":  "https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.28/LuYin.Music.Box-v2.0.28-x86.apk",
-                         "sha256":  "b40fab3c65915c8dce5bbf250410b27d3ba9c47147ace685d4b5e24f048a39f9",
+                         "sha256":  "055c1deb4ed41a294debb7f98f005e854b6611814c9d3cf1b14c3fb842439f5f",
                          "versionCode":  258002,
                          "versionName":  "2.0.28"
                      },
@@ -34,7 +34,7 @@
                          "abi":  "x86_64",
                          "minSdk":  24,
                          "url":  "https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.28/LuYin.Music.Box-v2.0.28-x86_64.apk",
-                         "sha256":  "236a550f935566f4bf547a7bc90c25f66b1b8f8f2f9f251f02d4759d18a359c0",
+                         "sha256":  "59823c6c5e9431ac48b1da0b89e9493937f877b94a011b8d1277f55b2aedde4a",
                          "versionCode":  258004,
                          "versionName":  "2.0.28"
                      }
