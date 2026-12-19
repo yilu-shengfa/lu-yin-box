@@ -1,42 +1,42 @@
 {
-    "versionName":  "2.0.28",
-    "versionCode":  258,
+    "versionName":  "2.0.29",
+    "versionCode":  259,
     "minSdk":  24,
-    "releaseNotes":  "【下载管理】\n• 有声书下载任务支持删除整本书：在下载管理中长按书名或点击删除按钮，可一次移除整本书及其任务与本地文件。\n• 下载管理整本删除按钮使用清晰直观的垃圾桶图标，操作含义一目了然。\n• 下载任务列表展开更顺畅，下载失败或尚未开始的任务也能正常展开查看每一集。\n\n【文字与歌词渐变】\n• 全局文字颜色支持纯色、双色渐变、三色渐变和跟随主题，并支持整句渐变、单字渐变两种范围。\n• 渐变方向提供左至右、右至左、上至下、下至上、左上至右下、右上至左下、中心向外、对角折射八种选择。\n• 歌词可单独设置渐变模式、整句/单字范围与渐变方向，高亮歌词与逐字演唱效果更丰富。\n• 文字渐变色会按当前背景自动调整可读性，明暗主题下都保持清晰。\n\n【主题与界面】\n• 主题背景渐变新增梦幻、霓虹、极光、日落风格，与关闭、柔和、鲜明共七种样式。\n• 顶部标题、导航菜单等位置的文字显示更完整，渐变文字在各类布局下保持整齐。",
+    "releaseNotes":  "【在线音乐】\n• 软件设置中的网易云网页登录页面显示更完整，可双指缩放查看与输入账号信息。\n\n【自定义源管理】\n• 底部按钮调整为「全选 / 移除 / 导入 / 检测 / 导出」，常用操作更集中。\n• 支持同时检测多个自定义源是否有效，检测中可查看进度与结果，并可随时停止；检测结果会保留，再次打开仍可查看。\n• 长按拖动排序更顺手，拖动时列表跟随移动并自动让位，排序结果会保存。\n• 支持勾选多个自定义源后批量移除，全选与取消全选操作更准确。\n• 支持通过在线链接或本地文件导入自定义源，导入过程中显示进度，失败项可查看明细。\n\n【软件设置】\n• 精简软件设置中的部分选项，界面更清晰。",
     "force":  false,
-    "publishedAt":  "2026-12-18T17:41:18Z",
+    "publishedAt":  "2026-12-19T07:03:27Z",
     "packages":  [
                      {
                          "abi":  "arm64-v8a",
                          "minSdk":  24,
-                         "url":  "https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.28/LuYin.Music.Box-v2.0.28-arm64-v8a.apk",
-                         "sha256":  "ed5b8c275f2929f94e30996c22c0071273bde175f28badeb2558032b79aad4ec",
-                         "versionCode":  258003,
-                         "versionName":  "2.0.28"
+                         "url":  "https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.29/LuYin.Music.Box-v2.0.29-arm64-v8a.apk",
+                         "sha256":  "76bff79976f3ac54ff3ae4cf727874cf540802ed9a1d85afd4b3626238d058ad",
+                         "versionCode":  259003,
+                         "versionName":  "2.0.29"
                      },
                      {
                          "abi":  "armeabi-v7a",
                          "minSdk":  24,
-                         "url":  "https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.28/LuYin.Music.Box-v2.0.28-armeabi-v7a.apk",
-                         "sha256":  "7db7cafc5bd12d6cb646569e227b07bafaeeb68b2efab9c67eb8b1ec84412305",
-                         "versionCode":  258001,
-                         "versionName":  "2.0.28"
+                         "url":  "https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.29/LuYin.Music.Box-v2.0.29-armeabi-v7a.apk",
+                         "sha256":  "69b27c86a410a3562b3c2edc20860f3223613b086eb102c119a95c8d4d461315",
+                         "versionCode":  259001,
+                         "versionName":  "2.0.29"
                      },
                      {
                          "abi":  "x86",
                          "minSdk":  24,
-                         "url":  "https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.28/LuYin.Music.Box-v2.0.28-x86.apk",
-                         "sha256":  "055c1deb4ed41a294debb7f98f005e854b6611814c9d3cf1b14c3fb842439f5f",
-                         "versionCode":  258002,
-                         "versionName":  "2.0.28"
+                         "url":  "https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.29/LuYin.Music.Box-v2.0.29-x86.apk",
+                         "sha256":  "c707b5adfa0a3a5ef58a1b9993c7c54df253523e016e1031302bd080b3aa538b",
+                         "versionCode":  259002,
+                         "versionName":  "2.0.29"
                      },
                      {
                          "abi":  "x86_64",
                          "minSdk":  24,
-                         "url":  "https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.28/LuYin.Music.Box-v2.0.28-x86_64.apk",
-                         "sha256":  "59823c6c5e9431ac48b1da0b89e9493937f877b94a011b8d1277f55b2aedde4a",
-                         "versionCode":  258004,
-                         "versionName":  "2.0.28"
+                         "url":  "https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.29/LuYin.Music.Box-v2.0.29-x86_64.apk",
+                         "sha256":  "047b9e3132a755389b317080382b4f50bfcba873e2332b81a4dbd36e7583563e",
+                         "versionCode":  259004,
+                         "versionName":  "2.0.29"
                      }
                  ]
 }

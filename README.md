@@ -4,7 +4,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Android-8.0%2B-brightgreen" alt="Android">
-  <img src="https://img.shields.io/badge/version-2.0.28-blue" alt="Version">
+  <img src="https://img.shields.io/badge/version-2.0.29-blue" alt="Version">
   <img src="https://img.shields.io/badge/arch-arm64--v8a%20%7C%20armeabi--v7a%20%7C%20x86%20%7C%20x86__64-orange" alt="Arch">
 </p>
 
@@ -16,14 +16,14 @@
 
 ## 下载安装
 
-前往 [v2.0.28 发布页](https://github.com/yilu-shengfa/lu-yin-box/releases/tag/v2.0.28) 下载安装包。
+前往 [v2.0.29 发布页](https://github.com/yilu-shengfa/lu-yin-box/releases/tag/v2.0.29) 下载安装包。
 
 | 安装包 | 适用设备 |
 |---|---|
-| [arm64-v8a](https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.28/LuYin.Music.Box-v2.0.28-arm64-v8a.apk) | 主流 Android 手机与平板，通常优先选择 |
-| [armeabi-v7a](https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.28/LuYin.Music.Box-v2.0.28-armeabi-v7a.apk) | 32 位 Android 设备 |
-| [x86_64](https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.28/LuYin.Music.Box-v2.0.28-x86_64.apk) | 64 位 Android 模拟器等设备 |
-| [x86](https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.28/LuYin.Music.Box-v2.0.28-x86.apk) | 32 位 Android 模拟器等设备 |
+| [arm64-v8a](https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.29/LuYin.Music.Box-v2.0.29-arm64-v8a.apk) | 主流 Android 手机与平板，通常优先选择 |
+| [armeabi-v7a](https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.29/LuYin.Music.Box-v2.0.29-armeabi-v7a.apk) | 32 位 Android 设备 |
+| [x86_64](https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.29/LuYin.Music.Box-v2.0.29-x86_64.apk) | 64 位 Android 模拟器等设备 |
+| [x86](https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.29/LuYin.Music.Box-v2.0.29-x86.apk) | 32 位 Android 模拟器等设备 |
 
 不确定设备类型时，可先选择 `arm64-v8a`。覆盖安装通常会保留已有的收藏、记录和设置。
 
@@ -38,8 +38,8 @@
 
 ## 更新内容
 
+- [v2.0.29 更新功能说明](鹿音盒-v2.0.29-更新功能说明.md)
 - [v2.0.28 更新功能说明](鹿音盒-v2.0.28-更新功能说明.md)
-- [v2.0.27 更新功能说明](鹿音盒-v2.0.27-更新功能说明.md)
 - [全部发布版本](https://github.com/yilu-shengfa/lu-yin-box/releases)
 - 在应用“设置 → 应用更新”中也可以查看版本信息、检查更新和阅读本次更新内容。
 
