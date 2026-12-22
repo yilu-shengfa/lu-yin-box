@@ -1,41 +1,41 @@
 {
     "versionName":  "2.0.32",
-    "versionCode":  262,
+    "versionCode":  263,
     "minSdk":  24,
-    "releaseNotes":  "【应用更新】\n• 新增更新线路智能竞速：自动探测当前网络下最快的下载线路，清单与安装包下载自动切换最优通道，并保持全程 SHA-256 校验。\n\n【在线视频】\n• 新增单源播放严格模式：关闭自动换源后，保持当前源播放，不自动跨源跳转。\n• 新增纯音乐源音频频谱动态效果：跟随歌词设置中的频谱开关与样式，小窗、全屏、横屏、竖屏均支持。\n• 新增在线视频源歌词字段（lrc/lyric/lyrics）识别与透传。\n• 新增多类加密自解码 .py 源与本地包配置自愈支持。\n\n【兼容性】\n• 新增 catvod 风格 JS 蜘蛛基类与 T4/BaseSpider Python 契约兼容支持，扩展主流蜘蛛源可直接运行。\n• 新增多入口统一的 py/js/jar 蜘蛛源识别与导入校验，覆盖深链、单文件、文件夹与远程地址导入。",
+    "releaseNotes":  "【应用更新】\n• 优化更新方式和下载速度。\n\n【在线视频】\n• 新增单源播放严格模式：关闭自动换源后，保持当前源播放，不自动跨源跳转。\n• 新增纯音乐源音频频谱动态效果：跟随歌词设置中的频谱开关与样式，小窗、全屏、横屏、竖屏均支持。\n• 新增在线视频源歌词字段（lrc/lyric/lyrics）识别与透传。\n\n【兼容性】\n• JS\\T4\\BS\\PY等契约兼容支持更强。\n\n【少儿模式】\n• 新增强化审查。\n\n【界面】\n• 爱幼模式下在线视频分类栏与筛选栏的纵向间距更紧凑，横屏竖屏同步适配。",
     "force":  false,
-    "publishedAt":  "2026-12-21T18:08:34Z",
+    "publishedAt":  "2026-12-22T00:37:31Z",
     "packages":  [
                      {
                          "abi":  "arm64-v8a",
                          "minSdk":  24,
                          "url":  "https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.32/LuYin.Music.Box-v2.0.32-arm64-v8a.apk",
-                         "sha256":  "3bbb00b5b80f2b0a13206284435008a15f094583ecbe08506e0d970e12cdb19d",
-                         "versionCode":  262003,
+                         "sha256":  "87b889e71355ba4da8fc5fe59b9e7b9fa78348617300c641985e0f1316280cc4",
+                         "versionCode":  263003,
                          "versionName":  "2.0.32"
                      },
                      {
                          "abi":  "armeabi-v7a",
                          "minSdk":  24,
                          "url":  "https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.32/LuYin.Music.Box-v2.0.32-armeabi-v7a.apk",
-                         "sha256":  "b9abd93dd3fc6a5c2ca450b7610f563019550f08461c98d3f75d2710c529b008",
-                         "versionCode":  262001,
+                         "sha256":  "963e2508ce468ead013b2d60d2c90f2476705b07015642594777b1b2120690bd",
+                         "versionCode":  263001,
                          "versionName":  "2.0.32"
                      },
                      {
                          "abi":  "x86",
                          "minSdk":  24,
                          "url":  "https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.32/LuYin.Music.Box-v2.0.32-x86.apk",
-                         "sha256":  "aaff33aae4c62a4fca2e919ed87a0ca4e8cbdb0def737ed442b9543050ec3bd4",
-                         "versionCode":  262002,
+                         "sha256":  "d0ba9a7bb19717f964152be715c76feaa3cec015c5ff488b8af7fe776cb230dc",
+                         "versionCode":  263002,
                          "versionName":  "2.0.32"
                      },
                      {
                          "abi":  "x86_64",
                          "minSdk":  24,
                          "url":  "https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.32/LuYin.Music.Box-v2.0.32-x86_64.apk",
-                         "sha256":  "18727d3e6c34a4a5238f85468b8031c4c8a82dd43335c8041d68bb3c929b0550",
-                         "versionCode":  262004,
+                         "sha256":  "b0e61c5e2e60fc1fe164f242549f62df06b9bc999b17efb027e5f7676b14277e",
+                         "versionCode":  263004,
                          "versionName":  "2.0.32"
                      }
                  ]
