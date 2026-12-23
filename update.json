@@ -1,42 +1,42 @@
 {
-    "versionName":  "2.0.32",
-    "versionCode":  263,
-    "minSdk":  24,
-    "releaseNotes":  "【应用更新】\n• 优化更新方式和下载速度。\n\n【在线视频】\n• 新增单源播放严格模式：关闭自动换源后，保持当前源播放，不自动跨源跳转。\n• 新增纯音乐源音频频谱动态效果：跟随歌词设置中的频谱开关与样式，小窗、全屏、横屏、竖屏均支持。\n• 新增在线视频源歌词字段（lrc/lyric/lyrics）识别与透传。\n\n【兼容性】\n• JS\\T4\\BS\\PY等契约兼容支持更强。\n\n【少儿模式】\n• 新增强化审查。\n\n【界面】\n• 爱幼模式下在线视频分类栏与筛选栏的纵向间距更紧凑，横屏竖屏同步适配。",
-    "force":  false,
-    "publishedAt":  "2026-12-22T00:37:31Z",
-    "packages":  [
-                     {
-                         "abi":  "arm64-v8a",
-                         "minSdk":  24,
-                         "url":  "https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.32/LuYin.Music.Box-v2.0.32-arm64-v8a.apk",
-                         "sha256":  "87b889e71355ba4da8fc5fe59b9e7b9fa78348617300c641985e0f1316280cc4",
-                         "versionCode":  263003,
-                         "versionName":  "2.0.32"
-                     },
-                     {
-                         "abi":  "armeabi-v7a",
-                         "minSdk":  24,
-                         "url":  "https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.32/LuYin.Music.Box-v2.0.32-armeabi-v7a.apk",
-                         "sha256":  "963e2508ce468ead013b2d60d2c90f2476705b07015642594777b1b2120690bd",
-                         "versionCode":  263001,
-                         "versionName":  "2.0.32"
-                     },
-                     {
-                         "abi":  "x86",
-                         "minSdk":  24,
-                         "url":  "https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.32/LuYin.Music.Box-v2.0.32-x86.apk",
-                         "sha256":  "d0ba9a7bb19717f964152be715c76feaa3cec015c5ff488b8af7fe776cb230dc",
-                         "versionCode":  263002,
-                         "versionName":  "2.0.32"
-                     },
-                     {
-                         "abi":  "x86_64",
-                         "minSdk":  24,
-                         "url":  "https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.32/LuYin.Music.Box-v2.0.32-x86_64.apk",
-                         "sha256":  "b0e61c5e2e60fc1fe164f242549f62df06b9bc999b17efb027e5f7676b14277e",
-                         "versionCode":  263004,
-                         "versionName":  "2.0.32"
-                     }
-                 ]
+    "versionName": "2.0.33",
+    "versionCode": 264,
+    "minSdk": 24,
+    "releaseNotes": "• 优化在线播放加载与切换体验，播放更顺畅。\n• 优化设置页面显示与常用操作体验。",
+    "force": false,
+    "publishedAt": "2026-12-23T09:50:37Z",
+    "packages": [
+        {
+            "abi": "armeabi-v7a",
+            "minSdk": 24,
+            "url": "https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.33/LuYin.Music.Box-v2.0.33-armeabi-v7a.apk",
+            "sha256": "68e9e54075b01362c857be5871cc9e0767388234c6eb441d685572777fea391d",
+            "versionCode": 264001,
+            "versionName": "2.0.33"
+        },
+        {
+            "abi": "x86",
+            "minSdk": 24,
+            "url": "https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.33/LuYin.Music.Box-v2.0.33-x86.apk",
+            "sha256": "bb2db35a2ec9361514e8474afbfa5bb3173b0eb9cfcd964f77e52edbfb89ec4a",
+            "versionCode": 264002,
+            "versionName": "2.0.33"
+        },
+        {
+            "abi": "arm64-v8a",
+            "minSdk": 24,
+            "url": "https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.33/LuYin.Music.Box-v2.0.33-arm64-v8a.apk",
+            "sha256": "f032be22c14e9be1a61f78cfdd26e304130772087cf75ed6f0984c9c5c9c594d",
+            "versionCode": 264003,
+            "versionName": "2.0.33"
+        },
+        {
+            "abi": "x86_64",
+            "minSdk": 24,
+            "url": "https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.33/LuYin.Music.Box-v2.0.33-x86_64.apk",
+            "sha256": "620938296eea5691164245041090dfcdbb97bcad5c2e1be9c8ff806054301f95",
+            "versionCode": 264004,
+            "versionName": "2.0.33"
+        }
+    ]
 }
