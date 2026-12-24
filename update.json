@@ -1,42 +1,42 @@
 {
-    "versionName": "2.0.33",
-    "versionCode": 264,
-    "minSdk": 24,
-    "releaseNotes": "• 优化在线播放加载与切换体验，播放更顺畅。\n• 优化设置页面显示与常用操作体验。",
-    "force": false,
-    "publishedAt": "2026-12-23T09:50:37Z",
-    "packages": [
-        {
-            "abi": "armeabi-v7a",
-            "minSdk": 24,
-            "url": "https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.33/LuYin.Music.Box-v2.0.33-armeabi-v7a.apk",
-            "sha256": "68e9e54075b01362c857be5871cc9e0767388234c6eb441d685572777fea391d",
-            "versionCode": 264001,
-            "versionName": "2.0.33"
-        },
-        {
-            "abi": "x86",
-            "minSdk": 24,
-            "url": "https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.33/LuYin.Music.Box-v2.0.33-x86.apk",
-            "sha256": "bb2db35a2ec9361514e8474afbfa5bb3173b0eb9cfcd964f77e52edbfb89ec4a",
-            "versionCode": 264002,
-            "versionName": "2.0.33"
-        },
-        {
-            "abi": "arm64-v8a",
-            "minSdk": 24,
-            "url": "https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.33/LuYin.Music.Box-v2.0.33-arm64-v8a.apk",
-            "sha256": "f032be22c14e9be1a61f78cfdd26e304130772087cf75ed6f0984c9c5c9c594d",
-            "versionCode": 264003,
-            "versionName": "2.0.33"
-        },
-        {
-            "abi": "x86_64",
-            "minSdk": 24,
-            "url": "https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.33/LuYin.Music.Box-v2.0.33-x86_64.apk",
-            "sha256": "620938296eea5691164245041090dfcdbb97bcad5c2e1be9c8ff806054301f95",
-            "versionCode": 264004,
-            "versionName": "2.0.33"
-        }
-    ]
+  "versionName": "2.0.35",
+  "versionCode": 265,
+  "minSdk": 24,
+  "releaseNotes": "• 优化在线视频搜索与播放加载体验，响应更迅速。\n• 优化更新下载与常用操作体验，使用更顺畅。",
+  "force": false,
+  "publishedAt": "2026-12-24T00:33:45Z",
+  "packages": [
+    {
+      "abi": "armeabi-v7a",
+      "minSdk": 24,
+      "url": "https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.35/LuYin.Music.Box-2.0.35-armeabi-v7a.apk",
+      "sha256": "5fbd91611f9a726860d918e4a10f5dc7fe1d68f24ea271969ed03cb512b00ec4",
+      "versionCode": 265001,
+      "versionName": "2.0.35"
+    },
+    {
+      "abi": "x86",
+      "minSdk": 24,
+      "url": "https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.35/LuYin.Music.Box-2.0.35-x86.apk",
+      "sha256": "5ee1ee569a97440c6059ae4887600c2ab289977605567eebf52c511fcd8ef515",
+      "versionCode": 265002,
+      "versionName": "2.0.35"
+    },
+    {
+      "abi": "arm64-v8a",
+      "minSdk": 24,
+      "url": "https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.35/LuYin.Music.Box-2.0.35-arm64-v8a.apk",
+      "sha256": "a597a58ba10b9054d454c28dbacc0ec3ab44e9b54c96ec06a5770425739fdd6d",
+      "versionCode": 265003,
+      "versionName": "2.0.35"
+    },
+    {
+      "abi": "x86_64",
+      "minSdk": 24,
+      "url": "https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.35/LuYin.Music.Box-2.0.35-x86_64.apk",
+      "sha256": "5107845f3045295916d4bfef2dba6b45c86f08ee3fdeeb616068fd7a47f52076",
+      "versionCode": 265004,
+      "versionName": "2.0.35"
+    }
+  ]
 }
