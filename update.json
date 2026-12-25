@@ -1,62 +1,62 @@
 {
-  "versionName": "2.0.36",
-  "versionCode": 266,
+  "versionName": "2.0.37",
+  "versionCode": 267,
   "minSdk": 24,
-  "releaseNotes": "• 新增 MV 下载与本地视频「视频 / MV」分类，下载完成后自动归入本地视频，默认保存至「鹿音盒/音乐/MV」。\n• 下载管理新增「MV 下载」标签，分类入口横向均匀分布，任务管理更清晰。\n• 优化站源类型识别与搜索源设置同步，各处站源类型与数量显示更准确统一。\n• 优化本地音乐歌词联网获取与离线保存，已获取歌词在断网时也可正常显示。\n• 优化本地音乐封面与歌曲信息匹配，封面与歌曲保持一致。\n• 优化黑胶唱片动态光影与底部播放器歌词显示效果。\n• 新增字体大小 9 档与底部播放器高度、内容 9 档逐档联动，尺寸过渡更自然。",
+  "releaseNotes": "• 优化应用更新下载体验，新增多线路并行加速与高速线路优先，提升国内网络下更新速度。\n• 优化外部组件异常隔离，避免个别后台异常影响软件正常使用。",
   "force": false,
-  "publishedAt": "2026-12-24T15:29:15Z",
+  "publishedAt": "2026-12-25T00:22:31Z",
   "packages": [
     {
       "abi": "armeabi-v7a",
       "minSdk": 24,
-      "url": "https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.36/LuYin.Music.Box-2.0.36-armeabi-v7a.apk",
-      "sha256": "ac58b385e81b056f79eacea5fa1a11113ffbded01e05211b7a6358586bcdf2d4",
+      "url": "https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.37/LuYin.Music.Box-2.0.37-armeabi-v7a.apk",
+      "sha256": "c88a67f6c6f0e6a38f9d03850d7a9509ae9371db0bb72f5b5194e9ee231ec855",
       "mirrors": [
-        "https://gh-proxy.org/https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.36/LuYin.Music.Box-2.0.36-armeabi-v7a.apk",
-        "https://gh-proxy.com/https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.36/LuYin.Music.Box-2.0.36-armeabi-v7a.apk",
-        "https://cdn.gh-proxy.com/https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.36/LuYin.Music.Box-2.0.36-armeabi-v7a.apk"
+        "https://gh-proxy.org/https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.37/LuYin.Music.Box-2.0.37-armeabi-v7a.apk",
+        "https://gh-proxy.com/https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.37/LuYin.Music.Box-2.0.37-armeabi-v7a.apk",
+        "https://cdn.gh-proxy.com/https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.37/LuYin.Music.Box-2.0.37-armeabi-v7a.apk"
       ],
-      "versionCode": 266001,
-      "versionName": "2.0.36"
+      "versionCode": 267001,
+      "versionName": "2.0.37"
     },
     {
       "abi": "x86",
       "minSdk": 24,
-      "url": "https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.36/LuYin.Music.Box-2.0.36-x86.apk",
-      "sha256": "46e0ffd055516ada17615792effc906a90d7da7e460bc6089e1ff7d71fb8f323",
+      "url": "https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.37/LuYin.Music.Box-2.0.37-x86.apk",
+      "sha256": "ec5f2c4010b115a836aaa8c21143fd6bb9ce9258cd47ac283f37f8dd8c02d1cb",
       "mirrors": [
-        "https://gh-proxy.org/https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.36/LuYin.Music.Box-2.0.36-x86.apk",
-        "https://gh-proxy.com/https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.36/LuYin.Music.Box-2.0.36-x86.apk",
-        "https://cdn.gh-proxy.com/https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.36/LuYin.Music.Box-2.0.36-x86.apk"
+        "https://gh-proxy.org/https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.37/LuYin.Music.Box-2.0.37-x86.apk",
+        "https://gh-proxy.com/https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.37/LuYin.Music.Box-2.0.37-x86.apk",
+        "https://cdn.gh-proxy.com/https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.37/LuYin.Music.Box-2.0.37-x86.apk"
       ],
-      "versionCode": 266002,
-      "versionName": "2.0.36"
+      "versionCode": 267002,
+      "versionName": "2.0.37"
     },
     {
       "abi": "arm64-v8a",
       "minSdk": 24,
-      "url": "https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.36/LuYin.Music.Box-2.0.36-arm64-v8a.apk",
-      "sha256": "1bafdad90972486258e42d6ed4fdddb6acf9e2990d1d045d5d85a8354f59e8a0",
+      "url": "https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.37/LuYin.Music.Box-2.0.37-arm64-v8a.apk",
+      "sha256": "f7637afabc0bba3cde65fd63f3f8c2074fd559fec4859029f9114f9462338d3f",
       "mirrors": [
-        "https://gh-proxy.org/https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.36/LuYin.Music.Box-2.0.36-arm64-v8a.apk",
-        "https://gh-proxy.com/https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.36/LuYin.Music.Box-2.0.36-arm64-v8a.apk",
-        "https://cdn.gh-proxy.com/https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.36/LuYin.Music.Box-2.0.36-arm64-v8a.apk"
+        "https://gh-proxy.org/https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.37/LuYin.Music.Box-2.0.37-arm64-v8a.apk",
+        "https://gh-proxy.com/https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.37/LuYin.Music.Box-2.0.37-arm64-v8a.apk",
+        "https://cdn.gh-proxy.com/https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.37/LuYin.Music.Box-2.0.37-arm64-v8a.apk"
       ],
-      "versionCode": 266003,
-      "versionName": "2.0.36"
+      "versionCode": 267003,
+      "versionName": "2.0.37"
     },
     {
       "abi": "x86_64",
       "minSdk": 24,
-      "url": "https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.36/LuYin.Music.Box-2.0.36-x86_64.apk",
-      "sha256": "617e7c40b6bb8753bbc22d32f01ac4111035e649e75e98f3915f212b2b7eba5a",
+      "url": "https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.37/LuYin.Music.Box-2.0.37-x86_64.apk",
+      "sha256": "4de3df2369792821dd40a6533addda2ea2115c26b71c1ed7da7198faf611c177",
       "mirrors": [
-        "https://gh-proxy.org/https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.36/LuYin.Music.Box-2.0.36-x86_64.apk",
-        "https://gh-proxy.com/https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.36/LuYin.Music.Box-2.0.36-x86_64.apk",
-        "https://cdn.gh-proxy.com/https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.36/LuYin.Music.Box-2.0.36-x86_64.apk"
+        "https://gh-proxy.org/https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.37/LuYin.Music.Box-2.0.37-x86_64.apk",
+        "https://gh-proxy.com/https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.37/LuYin.Music.Box-2.0.37-x86_64.apk",
+        "https://cdn.gh-proxy.com/https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.37/LuYin.Music.Box-2.0.37-x86_64.apk"
       ],
-      "versionCode": 266004,
-      "versionName": "2.0.36"
+      "versionCode": 267004,
+      "versionName": "2.0.37"
     }
   ]
 }
