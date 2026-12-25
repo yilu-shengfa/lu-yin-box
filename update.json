@@ -4,7 +4,7 @@
   "minSdk": 24,
   "releaseNotes": "• 优化应用更新下载体验，新增多线路并行加速与高速线路优先，提升不同网络环境下的更新速度。\n• 优化外部组件异常隔离，避免个别后台异常影响软件正常使用。",
   "force": false,
-  "publishedAt": "2026-12-25T00:22:31Z",
+  "publishedAt": "2026-12-25T00:51:55Z",
   "packages": [
     {
       "abi": "armeabi-v7a",
