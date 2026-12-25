@@ -4,7 +4,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Android-7.0%2B-brightgreen" alt="Android">
-  <img src="https://img.shields.io/badge/version-2.0.37-blue" alt="Version">
+  <img src="https://img.shields.io/badge/version-2.0.38-blue" alt="Version">
   <img src="https://img.shields.io/badge/arch-arm64--v8a%20%7C%20armeabi--v7a%20%7C%20x86%20%7C%20x86__64-orange" alt="Arch">
 </p>
 
@@ -16,14 +16,14 @@
 
 ## 下载安装
 
-前往 [v2.0.37 发布页](https://github.com/yilu-shengfa/lu-yin-box/releases/tag/v2.0.37) 下载安装包。
+前往 [v2.0.38 发布页](https://github.com/yilu-shengfa/lu-yin-box/releases/tag/v2.0.38) 下载安装包。
 
 | 安装包 | 适用设备 |
 |---|---|
-| [arm64-v8a](https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.37/LuYin.Music.Box-2.0.37-arm64-v8a.apk) | 主流 Android 手机与平板，通常优先选择 |
-| [armeabi-v7a](https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.37/LuYin.Music.Box-2.0.37-armeabi-v7a.apk) | 32 位 Android 设备 |
-| [x86_64](https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.37/LuYin.Music.Box-2.0.37-x86_64.apk) | 64 位 Android 模拟器等设备 |
-| [x86](https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.37/LuYin.Music.Box-2.0.37-x86.apk) | 32 位 Android 模拟器等设备 |
+| [arm64-v8a](https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.38/LuYin.Music.Box-2.0.38-arm64-v8a.apk) | 主流 Android 手机与平板，通常优先选择 |
+| [armeabi-v7a](https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.38/LuYin.Music.Box-2.0.38-armeabi-v7a.apk) | 32 位 Android 设备 |
+| [x86_64](https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.38/LuYin.Music.Box-2.0.38-x86_64.apk) | 64 位 Android 模拟器等设备 |
+| [x86](https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.38/LuYin.Music.Box-2.0.38-x86.apk) | 32 位 Android 模拟器等设备 |
 
 不确定设备类型时，可先选择 `arm64-v8a`。覆盖安装通常会保留已有的收藏、记录和设置。
 
@@ -38,6 +38,7 @@
 
 ## 更新内容
 
+- [v2.0.38 更新功能说明](鹿音盒-v2.0.38-更新功能说明.md)
 - [v2.0.37 更新功能说明](鹿音盒-v2.0.37-更新功能说明.md)
 - [v2.0.36 更新功能说明](鹿音盒-v2.0.36-更新功能说明.md)
 - [v2.0.35 更新功能说明](鹿音盒-v2.0.35-更新功能说明.md)
@@ -53,14 +54,3 @@
 - 请遵守所在国家或地区的法律法规，勿将本应用用于违法违规用途。
 - 在线内容的可用性取决于内容提供方与当前网络状况。
 - 备份、恢复和云端同步前，建议先确认保存位置与账号信息。
-
-## 开源致谢
-
-鹿音盒的部分功能参考或使用了以下开源项目，在此向原作者与贡献者致谢：
-
-| 项目 | 原作者 | 项目地址 |
-|---|---|---|
-| lx-music-mobile | lyswhut | https://github.com/lyswhut/lx-music-mobile |
-| lx-netease-music-mobile | Toskysun | https://github.com/Toskysun/lx-netease-music-mobile |
-
-相关开源组件保留其各自的许可声明。
