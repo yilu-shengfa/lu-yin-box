@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "latestVersion": "2.0.38",
+  "versionCode": 268,
+  "publishedAt": "2026-12-25T03:05:12.679Z",
+  "locales": {
+    "zh-cn": {
+      "versionName": "2.0.38",
+      "versionCode": 268,
+      "path": "manual/v2.0.38/zh-cn.html",
+      "sha256": "53629fa5d787649a8d579dde3b44fb5ea6f8b6d7a36e368aa6eed57d62a7d155",
+      "publishedAt": "2026-12-25T03:05:12.679Z"
+    },
+    "zh-tw": {
+      "versionName": "2.0.38",
+      "versionCode": 268,
+      "path": "manual/v2.0.38/zh-tw.html",
+      "sha256": "1550f1a5d675dde9502a8fb0be3543546279a27dab0d20e162a18b7993a4989d",
+      "publishedAt": "2026-12-25T03:05:12.679Z"
+    },
+    "en-us": {
+      "versionName": "2.0.38",
+      "versionCode": 268,
+      "path": "manual/v2.0.38/en-us.html",
+      "sha256": "be056a45f55e02dfaaa7862d57ca58b5a9cbd2bc954ea54f7a263b5a80bbd257",
+      "publishedAt": "2026-12-25T03:05:12.679Z"
+    }
+  }
+}

@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-lu-manual="true" data-manual-version="2.0.38">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>用戶使用說明書</title>
+<style>
+:root {
+  --lh-bg: #f6f7f9;
+  --lh-surface: #ffffff;
+  --lh-text: #22262c;
+  --lh-muted: #626b76;
+  --lh-primary: #2f6fdb;
+  --lh-primary-text: #ffffff;
+  --lh-border: rgba(24, 32, 44, 0.12);
+  --lh-font-scale: 1;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html {
+  margin: 0;
+  padding: 0;
+  background: var(--lh-bg);
+  color: var(--lh-text);
+  font-size: calc(16px * var(--lh-font-scale));
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  padding: 0 16px 40px;
+  background: var(--lh-bg);
+  color: var(--lh-text);
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+.page { width: 100%; max-width: 860px; margin: 0 auto; }
+.hero {
+  margin: 24px 0 20px;
+  padding: 28px 24px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, var(--lh-primary), rgba(47, 111, 219, 0.62));
+  color: var(--lh-primary-text);
+  box-shadow: 0 10px 28px rgba(20, 40, 80, 0.12);
+}
+.hero h1 { margin: 0; font-size: 1.85em; line-height: 1.3; letter-spacing: 0.02em; }
+.hero p { margin: 10px 0 0; opacity: 0.92; font-size: 0.95em; }
+.hero .badge {
+  display: inline-block;
+  margin-top: 14px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.2);
+  font-size: 0.8em;
+  font-weight: 600;
+}
+.toc {
+  margin: 0 0 22px;
+  padding: 18px 20px;
+  border: 1px solid var(--lh-border);
+  border-radius: 16px;
+  background: var(--lh-surface);
+}
+.toc h2 { margin: 0 0 12px; font-size: 1.05em; color: var(--lh-primary); }
+.toc ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 8px 12px;
+}
+.toc a {
+  display: block;
+  padding: 6px 10px;
+  border-radius: 10px;
+  color: var(--lh-text);
+  text-decoration: none;
+  font-size: 0.9em;
+  background: var(--lh-bg);
+  border: 1px solid transparent;
+}
+.toc a:hover, .toc a:focus { border-color: var(--lh-primary); color: var(--lh-primary); }
+section.card {
+  margin: 0 0 18px;
+  padding: 22px 24px;
+  border: 1px solid var(--lh-border);
+  border-radius: 16px;
+  background: var(--lh-surface);
+}
+h2.sec-title {
+  margin: 0 0 14px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid var(--lh-primary);
+  font-size: 1.28em;
+  line-height: 1.4;
+}
+h3 { margin: 20px 0 8px; font-size: 1.05em; color: var(--lh-primary); }
+h4 { margin: 14px 0 6px; font-size: 0.98em; }
+p { margin: 8px 0; }
+ul, ol { margin: 8px 0; padding-left: 1.5em; }
+li { margin: 5px 0; }
+.key {
+  display: inline-block;
+  padding: 1px 7px;
+  border-radius: 6px;
+  background: var(--lh-bg);
+  border: 1px solid var(--lh-border);
+  font-weight: 600;
+  font-size: 0.9em;
+  white-space: nowrap;
+}
+.note, .tip, .warn {
+  margin: 14px 0;
+  padding: 14px 16px;
+  border-radius: 12px;
+  border-left: 4px solid var(--lh-primary);
+  background: var(--lh-bg);
+  font-size: 0.94em;
+}
+.note strong, .tip strong, .warn strong { color: var(--lh-primary); }
+.tip { border-left-color: #2f9e6f; }
+.warn { border-left-color: #d9822b; }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 12px;
+  margin: 12px 0;
+}
+.tile {
+  padding: 14px 16px;
+  border: 1px solid var(--lh-border);
+  border-radius: 12px;
+  background: var(--lh-bg);
+}
+.tile h4 { margin: 0 0 6px; color: var(--lh-primary); }
+.tile p { margin: 0; font-size: 0.92em; color: var(--lh-muted); }
+.table-wrap { width: 100%; overflow-x: auto; margin: 12px 0; }
+table { width: 100%; border-collapse: collapse; font-size: 0.92em; min-width: 420px; }
+th, td { padding: 10px 12px; border: 1px solid var(--lh-border); text-align: left; vertical-align: top; }
+th { background: var(--lh-bg); font-weight: 600; }
+.steps { counter-reset: step; list-style: none; padding-left: 0; }
+.steps li { position: relative; padding-left: 2.2em; margin: 10px 0; }
+.steps li::before {
+  counter-increment: step;
+  content: counter(step);
+  position: absolute;
+  left: 0;
+  top: 2px;
+  width: 1.6em;
+  height: 1.6em;
+  border-radius: 50%;
+  background: var(--lh-primary);
+  color: var(--lh-primary-text);
+  text-align: center;
+  line-height: 1.6em;
+  font-size: 0.85em;
+  font-weight: 700;
+}
+footer {
+  margin: 26px auto 0;
+  padding: 18px 20px;
+  text-align: center;
+  color: var(--lh-muted);
+  font-size: 0.88em;
+  border-top: 1px solid var(--lh-border);
+}
+@media (max-width: 640px) {
+  body { padding: 0 10px 28px; }
+  .hero { margin: 12px 0 14px; padding: 20px 16px; border-radius: 16px; }
+  .hero h1 { font-size: 1.5em; }
+  section.card { padding: 16px 14px; border-radius: 14px; }
+  .toc { padding: 14px; }
+  .toc ol { grid-template-columns: 1fr; }
+  table { min-width: 380px; }
+}
+@media (orientation: landscape) and (max-height: 520px) {
+  .hero { margin: 10px 0 12px; padding: 14px 18px; }
+  .hero h1 { font-size: 1.35em; }
+  section.card { padding: 14px 18px; }
+  .toc ol { grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); }
+}
+</style>
+</head>
+<body>
+<div class="page">
+
+<header class="hero">
+  <h1>用戶使用說明書</h1>
+  <p>從播放、聽書、影片到設定與備份，依照日常使用順序整理每一步操作。</p>
+  <span class="badge">适用于鹿音盒 v2.0.38</span>
+</header>
+
+<nav class="toc" aria-label="目錄">
+  <h2>目錄</h2>
+  <ol>
+    <li><a href="#intro">一、認識鹿音盒與合規說明</a></li>
+    <li><a href="#start">二、開始使用</a></li>
+    <li><a href="#navigation">三、導覽與頁面配置</a></li>
+    <li><a href="#music">四、音樂播放與音質</a></li>
+    <li><a href="#audiobook">五、聽書與朗讀</a></li>
+    <li><a href="#video">六、線上影片與多媒體管理</a></li>
+    <li><a href="#search">七、搜尋、收藏與追劇</a></li>
+    <li><a href="#download">八、下載管理</a></li>
+    <li><a href="#settings">九、軟體設定與說明書入口</a></li>
+    <li><a href="#display">十、主題、字型與顯示</a></li>
+    <li><a href="#backup">十一、備份與還原</a></li>
+    <li><a href="#faq">十二、常見問題與位置速查</a></li>
+    <li><a href="#safety">十三、安全與版權提示</a></li>
+  </ol>
+</nav>
+
+<section class="card" id="intro">
+  <h2 class="sec-title">一、認識鹿音盒與合規說明</h2>
+  <p>鹿音盒是一款本機與線上媒體播放及管理工具，協助你整理本機檔案、播放自行設定的內容來源，並管理播放歷史、歌單與下載紀錄。</p>
+  <div class="note">
+    <strong>工具屬性說明</strong>
+    <p>本軟體不內建任何音樂、音訊、影片或文字內容。所有線上內容均來自你自行設定的內容來源；你應自行確保所播放、下載或管理的內容已獲得合法授權，尊重版權所有者的權利。</p>
+  </div>
+  <p>軟體不對所設定來源提供內容的合法性、準確性或完整性負責。請遵守當地法律法規，僅使用有權存取的內容。</p>
+</section>
+
+<section class="card" id="start">
+  <h2 class="sec-title">二、開始使用</h2>
+  <ol class="steps">
+    <li>首次開啟時閱讀使用者協議，瞭解資料來源與版權責任、隱私政策等條款後繼續。</li>
+    <li>依系統提示授予儲存或檔案存取權限，以便掃描本機歌曲與有聲書、儲存下載檔案。</li>
+    <li>按需授予通知、背景播放等權限，用於播放控制與背景持續播放。</li>
+    <li>進入「本地音樂」掃描裝置，或在「線上影片」中瀏覽你自行設定的內容來源。</li>
+  </ol>
+  <div class="tip">
+    <strong>提示</strong>
+    <p>權限可在「軟體設定」→「權限管理」中查看與調整；未授予儲存權限時，本機掃描與檔案儲存會受到限制。</p>
+  </div>
+</section>
+
+<section class="card" id="navigation">
+  <h2 class="sec-title">三、導覽與頁面配置</h2>
+  <p>主介面提供側邊欄與底部導覽兩種常用配置，橫螢幕與直螢幕均自適應顯示，可隨時切換頁面：</p>
+  <div class="grid">
+    <div class="tile"><h4>本地音樂</h4><p>掃描並播放本機歌曲與「有聲書（本地）」，管理歌單、歌手與資料夾。</p></div>
+    <div class="tile"><h4>線上影片</h4><p>瀏覽線上影音、直播與「多媒體管理中心」，也是收聽線上有聲書的入口。</p></div>
+    <div class="tile"><h4>立即搜尋</h4><p>跨本機與線上範圍尋找歌曲、歌手、專輯與影片。</p></div>
+    <div class="tile"><h4>下載管理</h4><p>查看影片、音樂與「有聲書下載」任務進度，暫停、重試或刪除。</p></div>
+  </div>
+  <p>底部播放列顯示目前曲目與播放狀態，點按可展開完整播放頁；側邊欄底部可進入「播放歷史」與「軟體設定」。</p>
+</section>
+
+<section class="card" id="music">
+  <h2 class="sec-title">四、音樂播放與音質</h2>
+  <h3>播放控制</h3>
+  <ul>
+    <li>在歌曲列表點按即可播放；播放頁提供「播放」「暫停」「上一首」「下一首」與進度拖曳。</li>
+    <li>播放模式可在單曲循環、列表循環、隨機、順序與心動模式間切換。</li>
+    <li>支援上下滑動切歌、手勢調整亮度與音量、一鍵鎖定螢幕。</li>
+    <li>支援畫中畫小窗、全螢幕橫直螢幕切換與多檔倍速。</li>
+  </ul>
+  <h3>音效、歌詞與桌面元件</h3>
+  <ul>
+    <li>播放頁設定中可進入「音效設定」「進階音訊」調整等化與輸出方式。</li>
+    <li>「歌詞設定」「桌面歌詞」可調整歌詞顯示、桌面海報與歌詞樣式。</li>
+    <li>自建播放清單可自由加入線上集數與本機影片，依個人習慣整理。</li>
+  </ul>
+  <div class="note"><strong>音質說明</strong><p>可選標準、高品質與無損等檔位，實際可播放檔位取決於所設定來源與當前網路環境。</p></div>
+</section>
+
+<section class="card" id="audiobook">
+  <h2 class="sec-title">五、聽書與朗讀</h2>
+  <h3>線上有聲書</h3>
+  <p>側邊欄「線上影片」→ 瀏覽並播放音訊內容，點右下角「聽」打開有聲書播放器；海報頁「聽」可回到正在播放的有聲書。</p>
+  <p>線上有聲書播放器支援倍速、章節列表、定時停止與逐集下載，下載任務可在「下載管理」→「有聲書下載」查看。</p>
+  <h3>本機有聲書</h3>
+  <p>側邊欄「本地音樂」→「有聲書（本地）」。工具列提供「新增」「管理」「排序」「歷史」；空態顯示「空空如也」與「點擊圖示掃描本機有聲書資料夾」。</p>
+  <ul>
+    <li>可點「掃描本機有聲書」或「選擇有聲書目錄」，依作者、主播、完結狀態與分類尋找。</li>
+    <li>書籍詳情頁可查看簡介、作者、主播與章節列表，支援正序、倒序、跳集與指定集數跳轉。</li>
+    <li>詳情頁提供「播放」「播放全部」「下載」「全部下載」與收藏操作。</li>
+  </ul>
+  <h3>播放器與文字朗讀</h3>
+  <div class="grid">
+    <div class="tile"><h4>斷點續聽</h4><p>進度自動記住，重新開啟時回到上次位置並略微倒回，方便接上剛才的內容。</p></div>
+    <div class="tile"><h4>獨立倍速</h4><p>聽書速度單獨設定，不影響聽歌速度。</p></div>
+    <div class="tile"><h4>章節與書籤</h4><p>章節列表隨時跳集；文字朗讀頁支援加書籤、記住捲動位置與選段朗讀。</p></div>
+    <div class="tile"><h4>定時漸弱停止</h4><p>設定時間後聲音慢慢變輕再停止，不突然打斷。</p></div>
+  </div>
+  <p>線上影片中的文字書詳情頁提供朗讀入口，可依需要切換聽書與朗讀。</p>
+</section>
+
+<section class="card" id="video">
+  <h2 class="sec-title">六、線上影片與多媒體管理</h2>
+  <p>「線上影片」→「多媒體管理中心」把觀看所需設定集中到一起，五個標籤分別是：<strong>多媒體、解析、串流媒體、登入、設定中心</strong>；同一行還有「一鍵設定」「少兒模式」「URL播放」「鹿聯」。</p>
+  <ul>
+    <li>「一鍵設定」可快速匯入、匯出或清空多媒體、解析設定、串流媒體與登入設定。</li>
+    <li>「少兒模式」用於切換更適合少兒觀看的介面與內容範圍。</li>
+    <li>「URL播放」可直接輸入位址播放；「鹿聯」用於裝置間連動。</li>
+    <li>影片詳情支援「追劇」與「加入藏匣」；直播支援「節目單」「時移與節目回看」。</li>
+  </ul>
+  <div class="warn"><strong>內容來源提醒</strong><p>上述線上內容均需由你自行設定並確保合法授權，軟體不提供任何預置影音內容。</p></div>
+</section>
+
+<section class="card" id="search">
+  <h2 class="sec-title">七、搜尋、收藏與追劇</h2>
+  <ul>
+    <li>側邊欄「立即搜尋」可按歌曲、歌手、專輯搜尋，也可在「線上影片」內搜尋影片與直播。</li>
+    <li>「藏匣」集中收藏、歷史與追劇；「線上影片」頂部歷史圖示與影片詳情「加入藏匣」按鈕均可進入。</li>
+    <li>影片詳情與「藏匣」中的「追劇」可集中查看更新提醒。</li>
+    <li>「播放歷史」記錄最近播放，長按可在「線上影片」中進入私密觀看。</li>
+  </ul>
+</section>
+
+<section class="card" id="download">
+  <h2 class="sec-title">八、下載管理</h2>
+  <ul>
+    <li>側邊欄「下載管理」集中查看影片、音樂與「有聲書下載」進度。</li>
+    <li>支援暫停、重試、刪除任務；已完成的有聲書會自動索引進本機書庫，便於離線續聽。</li>
+    <li>「下載管理」頁可即時查看進度，依狀態篩選與清理紀錄。</li>
+  </ul>
+  <div class="note"><strong>儲存提示</strong><p>下載檔案儲存在裝置儲存的鹿音盒目錄中，清理前請確認不再需要相應內容。</p></div>
+</section>
+
+<section class="card" id="settings">
+  <h2 class="sec-title">九、軟體設定與說明書入口</h2>
+  <p>側邊欄底部進入「軟體設定」。橫螢幕左側導覽與直螢幕頂部導覽順序一致，其中更新與說明相關的順序為：</p>
+  <p><span class="key">立即更新</span> → <span class="key">用戶使用說明書</span> → <span class="key">關於</span></p>
+  <ul>
+    <li>「立即更新」：檢查版本並查看更新說明，依提示完成安裝。</li>
+    <li>「用戶使用說明書」：在應用內打開本說明書，支援載入提示與失敗重試，不跳出應用。</li>
+    <li>「關於」：查看版本資訊、核心功能一覽、版權與免責聲明。</li>
+    <li>「基本設定」：調整「字型大小設定（切換後自動生效）」、狀態列高度、動畫與桌面歌詞等偏好。</li>
+    <li>「備份重置」：匯出與匯入備份，管理本機快取。</li>
+    <li>「權限管理」：集中查看與調整系統權限。</li>
+  </ul>
+</section>
+
+<section class="card" id="display">
+  <h2 class="sec-title">十、主題、字型與顯示</h2>
+  <p>介面支援明暗主題、主題色、自訂文字色與多檔字號，切換後自動生效，說明書正文同步跟隨。</p>
+  <ul>
+    <li>「字型大小設定（切換後自動生效）」提供「極小」至「巨大」等多檔選擇，大字號下列表與說明書正文同步放大。</li>
+    <li>自訂文字色可依個人偏好設定，系統會兼顧對比度以保持清晰可讀。</li>
+    <li>橫直螢幕切換時版面自動重排，目錄錨點與表格均可正常瀏覽。</li>
+  </ul>
+</section>
+
+<section class="card" id="backup">
+  <h2 class="sec-title">十一、備份與還原</h2>
+  <p>在「軟體設定」→「備份重置」中可選擇「匯出備份」或「匯入備份」。完整備份範圍如下：</p>
+  <div class="note">
+    <strong>包含內容</strong>
+    <p>包含多媒體、連結解析、串流媒體、內容來源、歌單、播放歷史、下載記錄與全部設定（含 WebDAV 密碼、登入 CK、自訂音源、字體）；相容舊歌單備份。硬體金鑰加密：本機匯入免金鑰，換機需輸入匯出金鑰。</p>
+  </div>
+  <ul>
+    <li>「匯出」：選擇備份儲存位置並妥善保管匯出金鑰。</li>
+    <li>「匯入」：選擇備份檔案，換機還原時依提示輸入匯出金鑰。</li>
+    <li>「匯出設定」與「匯入設定」：僅處理設定部分，便於快速轉移偏好。</li>
+  </ul>
+  <div class="warn"><strong>資料提醒</strong><p>匯出金鑰由你自行設定與保管，遺失後可能無法在其它裝置還原加密備份。</p></div>
+</section>
+
+<section class="card" id="faq">
+  <h2 class="sec-title">十二、常見問題與位置速查</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>想做的事</th><th>操作位置</th></tr></thead>
+      <tbody>
+        <tr><td>收聽線上有聲書</td><td>「線上影片」→ 播放音訊內容 → 右下角「聽」</td></tr>
+        <tr><td>掃描本機歌曲、有聲書</td><td>「本地音樂」→「全部歌曲」→「掃描裝置」 / 「有聲書（本地）」→「掃描本機有聲書」</td></tr>
+        <tr><td>查看有聲書下載</td><td>「下載管理」→「有聲書下載」</td></tr>
+        <tr><td>閱讀說明書</td><td>「軟體設定」→「用戶使用說明書」</td></tr>
+        <tr><td>調整字號與主題</td><td>「軟體設定」→「基本設定」→「字型大小設定（切換後自動生效）」</td></tr>
+        <tr><td>放行儲存或檔案存取權限</td><td>「軟體設定」→「權限管理」</td></tr>
+        <tr><td>備份或換機還原</td><td>「軟體設定」→「備份重置」→「匯出備份」/「匯入備份」</td></tr>
+        <tr><td>管理網盤登入</td><td>「線上影片」→「多媒體管理中心」→「登入」</td></tr>
+        <tr><td>開少兒模式</td><td>「線上影片」→「多媒體管理中心」→「少兒模式」</td></tr>
+        <tr><td>進入或退出私密觀看</td><td>長按「多媒體管理中心」設定圖示 3 秒</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <h3>說明書載入不出來怎麼辦</h3>
+  <p>請確認裝置已連網，打開「用戶使用說明書」後等待多線路並行取得；若顯示「說明書載入失敗，請檢查網路後重試」，點「重試」即可重新取得。不同營運商網路或網路波動時，可稍後再試。</p>
+</section>
+
+<section class="card" id="safety">
+  <h2 class="sec-title">十三、安全與版權提示</h2>
+  <ul>
+    <li>僅播放與管理你有權存取的本機檔案與自行設定來源，不透過本軟體取得未授權內容。</li>
+    <li>妥善保管備份金鑰、網盤登入資訊與自訂設定，不在不可信裝置中匯入備份。</li>
+    <li>如遇內容來源不可用，可在「多媒體管理中心」核對設定或網路狀態。</li>
+    <li>軟體隨版本更新持續優化，介面名稱與操作位置請以當前版本實際顯示為準。</li>
+  </ul>
+</section>
+
+<footer>适用于鹿音盒 v2.0.38</footer>
+</div>
+</body>
+</html>
