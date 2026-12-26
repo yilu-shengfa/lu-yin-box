@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en" data-lu-manual="true" data-manual-version="2.0.39">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>User Guide</title>
+<style>
+:root {
+  --lh-bg: Canvas;
+  --lh-surface: Canvas;
+  --lh-text: CanvasText;
+  --lh-muted: GrayText;
+  --lh-primary: LinkText;
+  --lh-primary-text: Canvas;
+  --lh-border: GrayText;
+  --lh-icon: LinkText;
+  --lh-hero-to: LinkText;
+  --lh-badge-bg: transparent;
+  --lh-shadow: transparent;
+  --lh-font-scale: 1;
+  color-scheme: light dark;
+}
+* { box-sizing: border-box; }
+html {
+  margin: 0;
+  padding: 0;
+  background: var(--lh-bg);
+  color: var(--lh-text);
+  font-size: calc(16px * var(--lh-font-scale));
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  padding: 0 16px 40px;
+  background: var(--lh-bg);
+  color: var(--lh-text);
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+.page { width: 100%; max-width: 860px; margin: 0 auto; }
+.hero {
+  margin: 24px 0 20px;
+  padding: 28px 24px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, var(--lh-primary), var(--lh-hero-to));
+  color: var(--lh-primary-text);
+  box-shadow: 0 10px 28px var(--lh-shadow);
+}
+.hero h1 { margin: 0; font-size: 1.85em; line-height: 1.3; letter-spacing: 0.02em; }
+.hero p { margin: 10px 0 0; opacity: 0.92; font-size: 0.95em; }
+.hero .badge {
+  display: inline-block;
+  margin-top: 14px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: var(--lh-badge-bg);
+  font-size: 0.8em;
+  font-weight: 600;
+}
+.toc {
+  margin: 0 0 22px;
+  padding: 18px 20px;
+  border: 1px solid var(--lh-border);
+  border-radius: 16px;
+  background: var(--lh-surface);
+}
+.toc h2 { margin: 0 0 12px; font-size: 1.05em; color: var(--lh-primary); }
+.toc ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 8px 12px;
+}
+.toc a {
+  display: block;
+  padding: 6px 10px;
+  border-radius: 10px;
+  color: var(--lh-text);
+  text-decoration: none;
+  font-size: 0.9em;
+  background: var(--lh-bg);
+  border: 1px solid transparent;
+}
+.toc a:hover, .toc a:focus { border-color: var(--lh-primary); color: var(--lh-primary); }
+section.card {
+  margin: 0 0 18px;
+  padding: 22px 24px;
+  border: 1px solid var(--lh-border);
+  border-radius: 16px;
+  background: var(--lh-surface);
+}
+h2.sec-title {
+  margin: 0 0 14px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid var(--lh-primary);
+  font-size: 1.28em;
+  line-height: 1.4;
+}
+h3 { margin: 20px 0 8px; font-size: 1.05em; color: var(--lh-primary); }
+h4 { margin: 14px 0 6px; font-size: 0.98em; }
+p { margin: 8px 0; }
+ul, ol { margin: 8px 0; padding-left: 1.5em; }
+li { margin: 5px 0; }
+.key {
+  display: inline-block;
+  padding: 1px 7px;
+  border-radius: 6px;
+  background: var(--lh-bg);
+  border: 1px solid var(--lh-border);
+  font-weight: 600;
+  font-size: 0.9em;
+  white-space: nowrap;
+}
+.note, .tip, .warn {
+  margin: 14px 0;
+  padding: 14px 16px;
+  border-radius: 12px;
+  border-left: 4px solid var(--lh-primary);
+  background: var(--lh-bg);
+  font-size: 0.94em;
+}
+.note strong, .tip strong, .warn strong { color: var(--lh-primary); }
+.tip { border-left-color: var(--lh-primary); }
+.warn { border-left-color: var(--lh-icon); }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 12px;
+  margin: 12px 0;
+}
+.tile {
+  padding: 14px 16px;
+  border: 1px solid var(--lh-border);
+  border-radius: 12px;
+  background: var(--lh-bg);
+}
+.tile h4 { margin: 0 0 6px; color: var(--lh-primary); }
+.tile p { margin: 0; font-size: 0.92em; color: var(--lh-muted); }
+.table-wrap { width: 100%; overflow-x: auto; margin: 12px 0; }
+table { width: 100%; border-collapse: collapse; font-size: 0.92em; min-width: 420px; }
+th, td { padding: 10px 12px; border: 1px solid var(--lh-border); text-align: left; vertical-align: top; }
+th { background: var(--lh-bg); font-weight: 600; }
+.steps { counter-reset: step; list-style: none; padding-left: 0; }
+.steps li { position: relative; padding-left: 2.2em; margin: 10px 0; }
+.steps li::before {
+  counter-increment: step;
+  content: counter(step);
+  position: absolute;
+  left: 0;
+  top: 2px;
+  width: 1.6em;
+  height: 1.6em;
+  border-radius: 50%;
+  background: var(--lh-primary);
+  color: var(--lh-primary-text);
+  text-align: center;
+  line-height: 1.6em;
+  font-size: 0.85em;
+  font-weight: 700;
+}
+footer {
+  margin: 26px auto 0;
+  padding: 18px 20px;
+  text-align: center;
+  color: var(--lh-muted);
+  font-size: 0.88em;
+  border-top: 1px solid var(--lh-border);
+}
+@media (max-width: 640px) {
+  body { padding: 0 10px 28px; }
+  .hero { margin: 12px 0 14px; padding: 20px 16px; border-radius: 16px; }
+  .hero h1 { font-size: 1.5em; }
+  section.card { padding: 16px 14px; border-radius: 14px; }
+  .toc { padding: 14px; }
+  .toc ol { grid-template-columns: 1fr; }
+  table { min-width: 380px; }
+}
+@media (orientation: landscape) and (max-height: 520px) {
+  .hero { margin: 10px 0 12px; padding: 14px 18px; }
+  .hero h1 { font-size: 1.35em; }
+  section.card { padding: 14px 18px; }
+  .toc ol { grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); }
+}
+</style>
+</head>
+<body>
+<div class="page">
+
+<header class="hero">
+  <h1>User Guide</h1>
+  <p>A clear guide to playback, audiobooks, video, settings, and backups, arranged in the order you use them.</p>
+  <span class="badge">适用于鹿音盒 v2.0.39</span>
+</header>
+
+<nav class="toc" aria-label="Table of contents">
+  <h2>Contents</h2>
+  <ol>
+    <li><a href="#intro">1. About This App and Compliance</a></li>
+    <li><a href="#start">2. Getting Started</a></li>
+    <li><a href="#navigation">3. Navigation and Layout</a></li>
+    <li><a href="#music">4. Music Playback and Audio</a></li>
+    <li><a href="#audiobook">5. Audiobooks and Read Aloud</a></li>
+    <li><a href="#video">6. Online Video and Media Center</a></li>
+    <li><a href="#search">7. Search, Favorites, and Following</a></li>
+    <li><a href="#download">8. Downloads</a></li>
+    <li><a href="#settings">9. Settings and This Manual</a></li>
+    <li><a href="#display">10. Theme, Text Size, and Display</a></li>
+    <li><a href="#backup">11. Backup and Restore</a></li>
+    <li><a href="#faq">12. Quick Reference and FAQ</a></li>
+    <li><a href="#safety">13. Safety and Copyright</a></li>
+  </ol>
+</nav>
+
+<section class="card" id="intro">
+  <h2 class="sec-title">1. About This App and Compliance</h2>
+  <p>This app is a player and organizer for local files and for online sources that you configure yourself. It helps you manage local media, playlists, play history, and downloads.</p>
+  <div class="note">
+    <strong>Tool nature</strong>
+    <p>This software does not bundle any music, audio, video, or written content. All online content comes from sources you configure yourself. You are responsible for ensuring that any content you play, download, or manage is properly authorized, and for respecting copyright holders.</p>
+  </div>
+  <p>The software is not responsible for the legality, accuracy, or completeness of content provided by sources you configure. Please follow local laws and access only content you are entitled to use.</p>
+</section>
+
+<section class="card" id="start">
+  <h2 class="sec-title">2. Getting Started</h2>
+  <ol class="steps">
+    <li>On first launch, read the user agreement covering data sources, copyright responsibility, and privacy, then continue.</li>
+    <li>Grant storage or file access when prompted so local songs and audiobooks can be scanned and downloads saved.</li>
+    <li>Optionally allow notifications and background playback for playback controls and continuous audio.</li>
+    <li>Open the local music area to scan your device, or browse online sources you have configured in the online video area.</li>
+  </ol>
+  <div class="tip"><strong>Tip</strong><p>Permissions can be reviewed under the settings area. Without storage access, local scanning and saving downloads are limited.</p></div>
+</section>
+
+<section class="card" id="navigation">
+  <h2 class="sec-title">3. Navigation and Layout</h2>
+  <p>The main screen offers a side menu and a bottom navigation bar, adapting automatically to portrait and landscape screens:</p>
+  <div class="grid">
+    <div class="tile"><h4>Local Music</h4><p>Scan and play local songs and local audiobooks, and organize playlists, artists, and folders.</p></div>
+    <div class="tile"><h4>Online Video</h4><p>Browse online audio and video, live streams, and the media center. This is also where online audiobooks are played.</p></div>
+    <div class="tile"><h4>Search</h4><p>Find songs, artists, albums, and videos across local and online scopes.</p></div>
+    <div class="tile"><h4>Downloads</h4><p>Track video, music, and audiobook download tasks; pause, retry, or remove them.</p></div>
+  </div>
+  <p>The bottom playback bar shows the current track and expands into the full player. Play history and settings are available from the side menu.</p>
+</section>
+
+<section class="card" id="music">
+  <h2 class="sec-title">4. Music Playback and Audio</h2>
+  <h3>Playback controls</h3>
+  <ul>
+    <li>Tap a song to play. The player provides play, pause, previous, next, and a seek bar.</li>
+    <li>Choose from single repeat, list repeat, shuffle, sequential, and favorite modes.</li>
+    <li>Swipe up or down to change tracks, use gestures for brightness and volume, and lock the screen with one tap.</li>
+    <li>Picture-in-picture, full-screen rotation, and multiple playback speeds are supported.</li>
+  </ul>
+  <h3>Collecting songs and the song menu</h3>
+  <ul>
+    <li>「Loved」under「Your Library」holds the songs you collect. Tap the three-dot menu beside an online song, a library song, or the playing song and choose「Collect」; collected songs show「Uncollect」so you can remove them.</li>
+    <li>In multi-select mode on an online song list, a「Collect」button appears on the same row to the right of「Temp List」, letting you collect all selected songs at once.</li>
+    <li>The three-dot menu items「Play Later」,「Share Song」, Play MV,「Detail」, and「Dislike」follow the corresponding switches in List settings; turning a switch off hides that item.</li>
+  </ul>
+  <h3>Audio effects, lyrics, and widgets</h3>
+  <ul>
+    <li>Open audio settings from the player to adjust equalizer and output options.</li>
+    <li>LuYin Acoustic Tuning offers 78 built-in presets and multiple saved custom profiles, with up to 64 adjustable bands (center frequency, gain, bandwidth, filter type), a response preview, and configuration import/export.</li>
+    <li>Advanced audio offers smooth fade transitions and high-resolution DSD decoding; exclusive passthrough automatically turns off audio effects.</li>
+    <li>Lyric settings and desktop lyrics let you customize lyric display and desktop posters.</li>
+    <li>Create playlists with online episodes and local videos to suit your routine.</li>
+  </ul>
+  <div class="note"><strong>Quality note</strong><p>Standard, high, and lossless options are offered; available quality depends on the configured source and your current network environment.</p></div>
+  <h3>Track transitions and output specifications</h3>
+  <ul>
+    <li>Under「Playback」in Settings or「Track Transition」on the player page, choose「Off」,「Gapless」, or「Crossfade」. For crossfade, pick「Short」,「Medium」, or「Long」. Changes are sent to the playback chain for the next track.</li>
+    <li>When playing an album or playlist continuously and the selected mode is actually effective, it is used. If the next track cannot be prepared in advance,「Fell back to normal playback」appears and playback continues in the normal way. Manual skips and pauses immediately cancel pending mixing, while smooth fade on pause and the sleep timer keep their original behavior.</li>
+    <li>Under「Playback」in Settings or「Output Spec」on the player page, view the current actual output and「Whether kept unchanged」.「Kept unchanged」appears only when the device and chain confirm it; otherwise the limiting condition is shown honestly without claiming unsupported specifications. When no output specification can be detected, the page says「Output spec not detected」.</li>
+    <li>「High-Res Passthrough」can be enabled when device, connection, and mutual-exclusion conditions are met. Enabling it pauses conflicting audio effects with a notice, and disabling it restores your previous configuration. When conditions are not met, the switch is disabled with an understandable device, connection, effect, or system-version reason.</li>
+  </ul>
+  <h3>Local library metadata and loudness policy</h3>
+  <ul>
+    <li>In「Local Music」and「Local Videos」, tap「Metadata」to switch between poster wall and list, and filter by genre, year, or album.「Incremental scan」updates only added or changed items, while「Full rescan」rechecks everything and reports how many items were added, updated, or failed. Failed recognition keeps the existing cover and tags.</li>
+    <li>In manage mode, select multiple items and tap「Batch tags」to set title, artist, album, album artist, year, and genre together. Items that cannot be written keep their original tags and show a reason.</li>
+    <li>Under「Playback」→「Playback quality」in Settings, see the actual adjustment applied to the current track and its strategy. Choose「Per track」or「Per album」loudness scope,「Attenuate only」or「Allow amplification」, and toggle「Loudness normalization」and「Dynamic loudness processing」. Changes take effect without restarting; when high-res passthrough is active, loudness processing is paused and shown honestly.</li>
+  </ul>
+  <h3>Media server quality tiers and offline</h3>
+  <ul>
+    <li>In「Media Server」, choose a「Playback tier」before browsing; the selected tier is used for playback and shown on screen. Servers without transcoding show only their real available tiers.</li>
+    <li>Playback position is merged by the most recent actual listening position, so reconnecting after offline use resumes at the correct point without rewinding or overwriting newer records.</li>
+    <li>Offline items are stored in a persistent location that survives cleanup of temporary files. The queue shows「Saved」,「Syncing」,「Resumable」, or「Failed」with a reason; tap「Resume」or「Retry」, and deleting an item removes its local file and list entry together.</li>
+  </ul>
+  <h3>Casting and preset binding</h3>
+  <ul>
+    <li>「Cast」on the playback page lists only the methods actually detected on your current device:「General cast」,「Wireless direct」,「TV direct」, and「App cast」. Unavailable methods are dimmed with the device or connection condition required. If the selected method fails, the app automatically switches to another available method and tells you; disconnecting returns to local playback without interrupting the app.</li>
+    <li>「Preset binding」on the playback page lets you bind a sound preset「By song」or「By device」. A song binding takes priority over a device binding. When the condition no longer matches, your previous settings are restored automatically and the panel shows「Current: by song」,「Current: by device」, or「No binding matched, original settings restored」.</li>
+    <li>You can「Export」and「Import」preset configurations you provide yourself. Each entry is checked before import; invalid entries are skipped and existing presets are kept. No presets of unknown origin are bundled, and no automatic headphone measurement is claimed.</li>
+  </ul>
+  <h3>Smart playback and listening stats</h3>
+  <ul>
+    <li>Under Settings →「Playback」→「Track transition」, turn on「Smart transition」and choose「Gentle」,「Balanced」, or「Dynamic」. When it is on,「Smart transition has taken over track transition」is shown; turning it off restores your manual transition mode and duration.</li>
+    <li>Under「Smart playback」, view and edit「Smart playlist」rules, or tap「Generate personal mix」to create visible rules from local play history. Empty states explain what is missing and offer an action; play habits are never uploaded and no cloud recommendations are made.</li>
+    <li>「Listening stats」shows real play counts and duration「By day」,「By week」, or「By month」, with「Clear stats」. Playback in Shadow sessions is never written into stats.</li>
+  </ul>
+  <h3>Update sources, custom themes, and text size</h3>
+  <ul>
+    <li>Under Settings →「Update Now」, view and switch between「Official channel」,「Backup channel」,「Stable channel」, and「Fast channel」. Checks and downloads follow the selected channel and automatically pick an available line; downgrading is not offered, and no rollback entry is provided.</li>
+    <li>Under Settings →「Theme」→「Custom theme colors」, pick「Primary」,「Body text」,「Secondary text」,「Light surface」,「Dark surface」, or「Liked color」from the existing color palette. You can「Save」, apply,「Export」, and「Import」; a failed import explains why and keeps your current theme.</li>
+    <li>When the system accessibility text size is increased, Settings, the playback page, dialogs, and the bottom player scale up gently together. No extra text-size scale is added, and the in-app「Text size」setting continues to work.</li>
+  </ul>
+</section>
+
+<section class="card" id="audiobook">
+  <h2 class="sec-title">5. Audiobooks and Read Aloud</h2>
+  <h3>Online audiobooks</h3>
+  <p>From the side menu, open Online Video, browse and play an audio item, then tap the Listen button at the lower right to open the audiobook player. The Listen button on the poster page returns to the audiobook currently playing.</p>
+  <p>The audiobook player supports speed control, chapter lists, a sleep timer, and episode downloads. Downloaded tasks appear under Downloads, in the audiobook section.</p>
+  <h3>Local audiobooks</h3>
+  <p>Open Local Music from the side menu, then choose the local audiobook tab. The toolbar offers add, manage, sort, and history. When the folder is empty, the page shows an empty state with a hint to scan the local audiobook folder.</p>
+  <ul>
+    <li>Scan your device or choose an audiobook folder, then browse by author, narrator, completion status, or category.</li>
+    <li>The book detail page shows a summary, author, narrator, and chapter list, with ascending or descending order and episode jump.</li>
+    <li>Play, play all, download, download all, and favorite actions are available on the detail page.</li>
+  </ul>
+  <h3>Player and read aloud</h3>
+  <div class="grid">
+    <div class="tile"><h4>Resume</h4><p>Progress is remembered automatically and rewinds slightly when reopened so you can pick up the thread.</p></div>
+    <div class="tile"><h4>Independent speed</h4><p>Audiobook speed is set separately from music playback speed.</p></div>
+    <div class="tile"><h4>Chapters and bookmarks</h4><p>Jump between chapters; the read-aloud page supports bookmarks, scroll position, and selected passage reading.</p></div>
+    <div class="tile"><h4>Fade-out sleep timer</h4><p>Volume fades gently before stopping at the chosen time.</p></div>
+  </div>
+  <p>Text book detail pages in the online video area also provide a read-aloud entry.</p>
+</section>
+
+<section class="card" id="video">
+  <h2 class="sec-title">6. Online Video and Media Center</h2>
+  <p>In Online Video, the media center gathers your configuration in five tabs: <strong>media, parsing, streaming, login, and settings</strong>, along with quick setup, kids mode, direct URL playback, and device linking.</p>
+  <ul>
+    <li>Quick setup helps import, export, or clear media, parsing, streaming, and login configurations.</li>
+    <li>Kids mode switches to a viewing interface and scope suited for children.</li>
+    <li>Direct URL playback accepts an address you provide; device linking connects compatible devices.</li>
+    <li>Video details support following a series and saving to the collection; live streams support schedules and time shifting.</li>
+  </ul>
+  <div class="warn"><strong>Content source reminder</strong><p>All online content above comes from sources you configure yourself and must be properly authorized. The software provides no bundled audio or video content.</p></div>
+</section>
+
+<section class="card" id="search">
+  <h2 class="sec-title">7. Search, Favorites, and Following</h2>
+  <ul>
+    <li>Use Search from the side menu for songs, artists, and albums, or search within Online Video for videos and live streams.</li>
+    <li>The collection gathers favorites, history, and followed series; it is reachable from the history icon in Online Video and from video detail pages.</li>
+    <li>Following a series from a detail page or the collection centralizes update reminders.</li>
+    <li>Play history records recent items, and a long press in Online Video enters Shadow sessions.</li>
+  </ul>
+</section>
+
+<section class="card" id="download">
+  <h2 class="sec-title">8. Downloads</h2>
+  <ul>
+    <li>Open Downloads from the side menu to view video, music, and audiobook tasks.</li>
+    <li>Pause, retry, or delete tasks. Completed music downloads are added to local music and「Local」automatically; completed audiobooks are indexed into the local library for offline listening.</li>
+    <li>Filter by status and clear records as needed.</li>
+  </ul>
+  <div class="note"><strong>Storage note</strong><p>Downloads are saved in the app folder on your device storage. Confirm that files are no longer needed before clearing them.</p></div>
+</section>
+
+<section class="card" id="settings">
+  <h2 class="sec-title">9. Settings and This Manual</h2>
+  <p>Open Settings from the side menu. The landscape side list and the portrait top list follow the same order; the update and manual entries appear as:</p>
+  <p><span class="key">Update Now</span> → <span class="key">User Guide</span> → <span class="key">About</span></p>
+  <ul>
+    <li>Update Now: check for a newer version and read its release notes, distinguishing「Already up to date」,「Current installation differs from the release, reinstall available」, and「Update required」. When「Update required」is shown, it cannot be skipped and the update prompt stays on screen; if a download fails, the latest release information is fetched again before retrying.</li>
+    <li>User Guide: opens instantly inside the app from built-in content, without leaving the app.</li>
+    <li>About: view version information, feature overview, copyright, and disclaimer.</li>
+    <li>Basic settings: adjust text size, status bar space, animations, and desktop lyrics.</li>
+    <li>List settings lets you turn「Collect」,「Play Later」,「Share Song」,「Detail」, and「Dislike」on or off; the three-dot menu beside songs displays only the enabled items.</li>
+    <li>Backup and reset: export or import backups and manage local caches.</li>
+    <li>Permission management: review and adjust system permissions.</li>
+  </ul>
+</section>
+
+<section class="card" id="display">
+  <h2 class="sec-title">10. Theme, Text Size, and Display</h2>
+  <p>The interface supports light and dark themes, accent colors, custom text color, and several text sizes. Changes take effect immediately and this manual follows along.</p>
+  <ul>
+    <li>Text size offers several levels from very small to very large; lists and this manual scale together.</li>
+    <li>Custom text color can be chosen to preference while maintaining readable contrast.</li>
+    <li>Layouts reflow automatically between portrait and landscape, and tables and contents links remain usable.</li>
+  </ul>
+</section>
+
+<section class="card" id="backup">
+  <h2 class="sec-title">11. Backup and Restore</h2>
+  <p>Open Settings, then Backup and Reset, to export or import a backup. A full backup includes:</p>
+  <div class="note">
+    <strong>Included data</strong>
+    <p>Includes multimedia, link parsing, streaming media, content sources, playlists, play history, download records and all settings (including WebDAV password, login CK, custom audio sources, fonts); compatible with old playlist backups. Hardware key encryption: no key needed for import on this device, export key required when switching devices.</p>
+  </div>
+  <ul>
+    <li>Export: choose where to save the backup and keep the export key safe.</li>
+    <li>Import: choose a backup file and enter the export key when restoring on another device.</li>
+    <li>Settings-only export and import let you move preferences quickly.</li>
+  </ul>
+  <div class="warn"><strong>Data reminder</strong><p>You set and keep the export key. If it is lost, an encrypted backup may not be restorable on another device.</p></div>
+</section>
+
+<section class="card" id="faq">
+  <h2 class="sec-title">12. Quick Reference and FAQ</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Task</th><th>Where to go</th></tr></thead>
+      <tbody>
+        <tr><td>Listen to an online audiobook</td><td>Online Video → play an audio item → Listen button at lower right</td></tr>
+        <tr><td>Scan local songs and audiobooks</td><td>Local Music → All Songs → Scan Device / Local Audiobook → Scan local audiobooks</td></tr>
+        <tr><td>Check audiobook downloads</td><td>Downloads → Audiobook downloads</td></tr>
+        <tr><td>Read the user manual</td><td>Settings → User Guide</td></tr>
+        <tr><td>Adjust text size and theme</td><td>Settings → Basic settings → Text size</td></tr>
+        <tr><td>Allow storage or file access</td><td>Settings → Permission management</td></tr>
+        <tr><td>Back up or restore on a new device</td><td>Settings → Backup and Reset → Export backup / Import backup</td></tr>
+        <tr><td>Manage cloud drive login</td><td>Online Video → Media Center → Login</td></tr>
+        <tr><td>Turn on kids mode</td><td>Online Video → Media Center → Kids mode</td></tr>
+        <tr><td>Enter or exit Shadow sessions</td><td>Long press the Media Center settings icon for 3 seconds</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <h3>If the manual does not load</h3>
+  <p>The User Guide is bundled with the app and opens instantly when tapped. Built-in content works under different network conditions with no waiting.</p>
+</section>
+
+<section class="card" id="safety">
+  <h2 class="sec-title">13. Safety and Copyright</h2>
+  <ul>
+    <li>Play and manage only local files and self-configured sources that you are authorized to access.</li>
+    <li>Keep backup keys, login details, and custom configurations safe; avoid importing backups on untrusted devices.</li>
+    <li>If a source is unavailable, review its configuration or your network status in the media center.</li>
+    <li>Interface names and locations may be refined in later versions; follow what your installed version displays.</li>
+  </ul>
+</section>
+
+<footer>适用于鹿音盒 v2.0.39</footer>
+</div>
+</body>
+</html>
