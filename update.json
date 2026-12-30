@@ -35,7 +35,10 @@
             "versionName": "2.0.51"
         },
         {
-            $115fd8e6e9e967d0699ccdfd93e6a530b6becd6eba7347766bf271bee54c0db01",
+            "abi": "arm64-v8a",
+            "minSdk": 24,
+            "url": "https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.51/LuYin.Music.Box-2.0.51-arm64-v8a.apk",
+            "sha256": "15fd8e6e9e967d0699ccdfd93e6a530b6becd6eba7347766bf271bee54c0db01",
             "mirrors": [
                 "https://ghproxy.net/https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.51/LuYin.Music.Box-2.0.51-arm64-v8a.apk",
                 "https://ghfast.top/https://github.com/yilu-shengfa/lu-yin-box/releases/download/v2.0.51/LuYin.Music.Box-2.0.51-arm64-v8a.apk",
