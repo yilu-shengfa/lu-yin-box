@@ -1,29 +1,29 @@
 {
   "schemaVersion": 1,
-  "latestVersion": "2.0.51",
-  "versionCode": 271,
-  "publishedAt": "2026-12-27T13:09:32.051Z",
+  "latestVersion": "2.0.53",
+  "versionCode": 273,
+  "publishedAt": "2026-12-31T15:23:15.015Z",
   "locales": {
     "zh-cn": {
-      "versionName": "2.0.51",
-      "versionCode": 271,
-      "path": "manual/v2.0.51/zh-cn.html",
-      "sha256": "88a29b9db34cb8fbc3f9517e40200e4a22156657579b1732c7cd19698f0a7137",
-      "publishedAt": "2026-12-27T13:09:32.051Z"
+      "versionName": "2.0.53",
+      "versionCode": 273,
+      "path": "manual/v2.0.53/zh-cn.html",
+      "sha256": "a088284404f61db06abc501679e71e940a82cafe334963caed043a188c9dda53",
+      "publishedAt": "2026-12-31T15:23:15.015Z"
     },
     "zh-tw": {
-      "versionName": "2.0.51",
-      "versionCode": 271,
-      "path": "manual/v2.0.51/zh-tw.html",
-      "sha256": "20c3818269f45b80eb1da8ddb24cbf33584059cac72049cd030a9580d4ec8fa1",
-      "publishedAt": "2026-12-27T13:09:32.051Z"
+      "versionName": "2.0.53",
+      "versionCode": 273,
+      "path": "manual/v2.0.53/zh-tw.html",
+      "sha256": "21741de9d883af5a8f0ce02b72d05b1e24b0d21eb13ff1e9180086f0a8122512",
+      "publishedAt": "2026-12-31T15:23:15.015Z"
     },
     "en-us": {
-      "versionName": "2.0.51",
-      "versionCode": 271,
-      "path": "manual/v2.0.51/en-us.html",
-      "sha256": "7cb604343922ea9d9f8a226057d8383856f0c61ce94dd2587bf4143d423e9ee0",
-      "publishedAt": "2026-12-27T13:09:32.051Z"
+      "versionName": "2.0.53",
+      "versionCode": 273,
+      "path": "manual/v2.0.53/en-us.html",
+      "sha256": "09f9e1ca003d7939970890a41781ddb15a78cd1aba43d4e78e6ff6e1442abffa",
+      "publishedAt": "2026-12-31T15:23:15.015Z"
     }
   }
 }
