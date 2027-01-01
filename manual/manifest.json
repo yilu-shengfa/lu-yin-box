@@ -8,21 +8,21 @@
       "versionName": "2.0.52",
       "versionCode": 272,
       "path": "manual/v2.0.52/zh-cn.html",
-      "sha256": "8e1573ed31be1adfc24b1d5de3e58a42ab30cebfdafd93b32ab48b8a2a9aa735",
+      "sha256": "f57d14d3c23415dae5ad068793735bb04b615a0c044fe06267a91223e0ffd4fa",
       "publishedAt": "2026-12-31T19:35:52.308Z"
     },
     "zh-tw": {
       "versionName": "2.0.52",
       "versionCode": 272,
       "path": "manual/v2.0.52/zh-tw.html",
-      "sha256": "355566355c54dfa0641ffef49bbae5e35c40f09bfbf0cec8376c14cbf90c4e11",
+      "sha256": "83c359557e53c0bb93b97cd64f1cae02ef3e75fe26f1b7462f3725a3165384ba",
       "publishedAt": "2026-12-31T19:35:52.308Z"
     },
     "en-us": {
       "versionName": "2.0.52",
       "versionCode": 272,
       "path": "manual/v2.0.52/en-us.html",
-      "sha256": "1245a68f706180148a4d969479507c24ff153ef9dae6145c5bc08ca7d1218445",
+      "sha256": "05ea03a8c3ff067bcf98ca1e74da72471a326f651fa1e5ad90b175186d993f95",
       "publishedAt": "2026-12-31T19:35:52.308Z"
     }
   }
